@@ -1,31 +1,31 @@
 class Solution {
 public:
-    long long speed(vector<int>& piles, int guess){
-        long long hours =0;
-        for(int i=0;i<piles.size();i++){
-           hours += piles[i]/guess ;
-           if (piles[i] % guess != 0) {
-                hours++;
+    bool canEat(vector<int>& piles, int h, int mid) {
+        long long count = 0;
+        for (int i = 0; i < piles.size(); i++) {
+            if (piles[i] % mid == 0) {
+                count += piles[i] / mid;
+            } else {
+                count += piles[i] / mid;
+                count++;
             }
         }
-        return hours ;
+        return count <= h ? true : false;
     }
     int minEatingSpeed(vector<int>& piles, int h) {
-        int start =1 ;
-        int end = *max_element(piles.begin(),piles.end());
-        int ans = INT_MAX ;
-        while(start<=end){
-            int guess = start+(end-start)/2 ;
-            long long hours = speed(piles,guess);
-            if(hours >h){
-                start = guess +1; 
-            }
-            else{
-                ans = min(ans ,guess);
-                end = guess-1 ;
+        int n = piles.size();
+        int start = 1;
+        int end = *max_element(piles.begin(), piles.end());
+        int ans =0;
+        while (start <= end) {
+            int mid = start + (end - start) / 2;
+            if (canEat(piles, h, mid)) {
+                end = mid - 1;
+                ans = mid;
+            } else {
+                start = mid + 1;
             }
         }
-        if(ans == INT_MAX ) return -1 ;
-        return ans ;
+        return ans;
     }
 };
