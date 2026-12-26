@@ -1,35 +1,34 @@
 class Solution {
 public:
     double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
-        vector<double> arr;
-        int i = 0;
-        int j = 0;
-        while (i < nums1.size() && j < nums2.size()) {
-            if (nums1[i] <= nums2[j]) {
-                arr.push_back(nums1[i]);
-                i++;
+        if (nums1.size() > nums2.size())
+    return findMedianSortedArrays(nums2, nums1);
+        int m = nums1.size();
+        int n = nums2.size();
+        int start = 0;
+        int end = m;
+        int leftsize = (m + n + 1) / 2;
+        while (start <= end) {
+            int mid1 = start + (end - start) / 2;
+            int mid2 = leftsize - mid1;
+
+            int l1 = (mid1 == 0) ? INT_MIN : nums1[mid1 - 1];
+            int l2 = (mid2 == 0) ? INT_MIN : nums2[mid2 - 1];
+            int r1 = (mid1 == m) ? INT_MAX : nums1[mid1];
+            int r2 = (mid2 == n) ? INT_MAX : nums2[mid2];
+
+            if (l1 <= r2 && l2 <= r1) {
+                if ((m + n) % 2 == 0) {
+                    return ((double)max(l1, l2) + min(r1, r2)) / 2.0;
+                }
+                return (double)max(l1, l2);
+            }
+            if (l2 > r1) {
+                start = mid1 + 1;
             } else {
-                arr.push_back(nums2[j]);
-                j++;
+                end = mid1 - 1;
             }
         }
-        while (i < nums1.size()) {
-            arr.push_back(nums1[i]);
-            i++;
-        }
-        while (j < nums2.size()) {
-            arr.push_back(nums2[j]);
-            j++;
-        }
-        int start = 0;
-        int end = arr.size()-1;
-        double ans = -1;
-        double med = start + (end - start) / 2;
-        if (arr.size() % 2 == 0) {
-            ans = (arr[med] + arr[med + 1])/2;
-        } else {
-            ans =arr[med] ;
-        }
-        return ans;
+        return -1;
     }
 };
