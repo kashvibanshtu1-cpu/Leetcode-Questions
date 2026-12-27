@@ -1,31 +1,22 @@
 class Solution {
 public:
-    int find(vector <int> arr){
-        int maxc = INT_MIN;
-        for(int i=0;i<arr.size();i++){
-            maxc= max(maxc,arr[i]);
-        }
-        return maxc;
-    }
-    int characterReplacement(string str, int k) {
-        int low =0;
-        int maxlen =INT_MIN;
-        vector<int> arr(256,0);
-        for(int high=0;high<str.size();high++){
-            arr[str[high]]++;
-            int len = high-low+1;
-            int Maxc = find(arr);
-            int diff = len-Maxc;
-            while(diff>k){
-              arr[str[low]]--;  
-              low++;
-              len = high-low+1;
-              Maxc = find(arr);
-              diff = len- Maxc ;
+    int characterReplacement(string s, int k) {
+        int n = s.size();
+        int maxfreq = 0;
+        unordered_map<char, int> mp;
+        int low = 0;
+        int ans = 0;
+        for (int high = 0; high < n; high++) {
+            int len = high - low + 1;
+            mp[s[high]]++;
+            maxfreq = max(maxfreq, mp[s[high]]);
+            while (k < (len - maxfreq)) {
+                mp[s[low]]--;
+                low++;
+                len = high - low + 1;
             }
-            len = high-low+1;
-            maxlen = max(maxlen,len);
+            ans = max(len, ans);
         }
-        return maxlen ;
+        return ans;
     }
 };
