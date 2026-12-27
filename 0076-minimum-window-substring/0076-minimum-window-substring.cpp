@@ -1,36 +1,37 @@
 class Solution {
 public:
-    bool find(vector<int> sarr, vector<int> tarr) {
-        for (int i = 0; i < sarr.size(); i++) {
-            if (tarr[i] > sarr[i]) {
+    bool isSame(vector<int>& nums1, vector<int>& nums2) {
+        for (int i = 0; i < 128; i++) {
+            if (nums1[i] > nums2[i])
                 return false;
-            }
-            
-        }return true;
+        }
+        return true;
     }
     string minWindow(string s, string t) {
-        vector<int> tarr(256, 0);
-        vector<int> sarr(256, 0);
+        vector<int> nums1(128, 0); // t
+        vector<int> nums2(128, 0); // s
         for (int i = 0; i < t.size(); i++) {
-            tarr[t[i]]++;
+            nums1[t[i]]++;
         }
+        int F_index;
+        int L_index;
         int low = 0;
         int minlen = INT_MAX;
-        int start = -1;
         for (int high = 0; high < s.size(); high++) {
-            sarr[s[high]]++;
-            while (find(sarr, tarr)) {
+            nums2[s[high]]++;
+            while (isSame(nums1, nums2)) {
                 int len = high - low + 1;
                 if (len < minlen) {
+                    F_index = low;
+                    L_index = high;
                     minlen = len;
-                    start = low;
                 }
-                sarr[s[low]]--;
+                nums2[s[low]]--;
                 low++;
             }
         }
-        if (start == -1)
-    return "";
-        return s.substr(start, minlen);
+        if (minlen == INT_MAX)
+            return "";
+        return s.substr(F_index, L_index - F_index + 1);
     }
 };
