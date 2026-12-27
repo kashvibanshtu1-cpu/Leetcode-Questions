@@ -1,18 +1,19 @@
 class Solution {
 public:
     int longestOnes(vector<int>& nums, int k) {
+        int n = nums.size();
+        int zero = 0;
         int low = 0;
         int maxlen = INT_MIN;
-        int count = 0;
-        for (int high = 0; high < nums.size(); high++) {
-            if(nums[high]==0){
-                count++;
+        for (int high = 0; high < n; high++) {
+            if (nums[high] == 0) {
+                zero++;
             }
-            while (count > k) {
+            while (zero > k) {
                 if (nums[low] == 0) {
-                    count--;
-                } 
-                 low++;
+                    zero--;
+                }
+                low++;
             }
             int len = high - low + 1;
             maxlen = max(maxlen, len);
