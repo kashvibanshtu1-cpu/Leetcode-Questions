@@ -1,25 +1,33 @@
 class Solution {
 public:
-    void gen(vector<string>& ans, string temp, int n, int open, int close) {
-        if (open == n && close == n) {
-            ans.push_back(temp);
+    void generateCombinations(int n, vector<string>& result,
+                              string& current, int openCount,
+                              int closeCount) {
+
+        if (openCount == n && closeCount == n) {
+            result.push_back(current);
             return;
         }
-        if (open < n) {
-            temp.push_back('(');
-            gen(ans, temp, n, open + 1, close);
-            temp.pop_back();
+
+        if (openCount < n) {
+            current.push_back('(');
+            generateCombinations(n, result, current, openCount + 1, closeCount);
+            current.pop_back();
         }
-        if (close < open && close < n) {
-            temp.push_back(')');
-            gen(ans, temp, n, open, close + 1);
-            temp.pop_back();
+
+        if (closeCount < openCount) {
+            current.push_back(')');
+            generateCombinations(n, result, current, openCount, closeCount + 1);
+            current.pop_back();
         }
     }
+
     vector<string> generateParenthesis(int n) {
-        vector<string> ans;
-        string temp = "";
-        gen(ans, temp, n, 0, 0);
-        return ans;
+        vector<string> result;
+        string current;
+
+        generateCombinations(n, result, current, 0, 0);
+
+        return result;
     }
 };
