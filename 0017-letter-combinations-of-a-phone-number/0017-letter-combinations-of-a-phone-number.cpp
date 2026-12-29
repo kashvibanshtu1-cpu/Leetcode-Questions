@@ -1,20 +1,21 @@
 class Solution {
 public:
-    void comb(string s, vector<string>& ans, int n, vector<string>& mp,
-              string temp, int indx) {
-        if (indx == n) {
+    void comb(string digits, vector<string>& dial, string temp,
+              vector<string>& ans, int i) {
+        if (i == digits.size()) {
             ans.push_back(temp);
             return;
         }
-        string a = mp[s[indx] - '0'];
-        for (int i = 0; i < a.size(); i++) {
-            temp.push_back(a[i]);
-            comb(s, ans, n, mp, temp, indx+1);
+        string ch = dial[digits[i] - '0'];
+        for (int k = 0; k < ch.size(); k++) {
+            temp.push_back(ch[k]);
+            comb(digits, dial, temp, ans, i + 1);
             temp.pop_back();
         }
+        return;
     }
-    vector<string> letterCombinations(string s) {
-        vector<string> mp = {
+    vector<string> letterCombinations(string digits) {
+        vector<string> dial = {
             "",     // 0
             "",     // 1
             "abc",  // 2
@@ -24,12 +25,11 @@ public:
             "mno",  // 6
             "pqrs", // 7
             "tuv",  // 8
-            "wxyz"  // 0
+            "wxyz"  // 9
         };
-         int n = s.size();
-        vector<string> ans;
         string temp = "";
-        comb(s, ans, n, mp, temp, 0);
+        vector<string> ans;
+        comb(digits, dial, temp, ans, 0);
         return ans;
     }
 };
