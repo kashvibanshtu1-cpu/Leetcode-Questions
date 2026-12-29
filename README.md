@@ -14,6 +14,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | [0033-search-in-rotated-sorted-array](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0055-jump-game/) | Medium |
@@ -447,6 +448,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0113-path-sum-ii/) | Medium |
