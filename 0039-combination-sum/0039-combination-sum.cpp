@@ -1,29 +1,29 @@
 class Solution {
 public:
-    void valid(vector<int>& cand, int tar, int sum, vector<vector<int>>& ans,
-               vector<int>& temp, int i, int n) {
-        if (i == n) {
+    void comb(vector<int>& nums, int tar, vector<vector<int>>& ans,
+              vector<int>& temp, int sum, int i) {
+        if (i == nums.size()) {
             if (sum == tar) {
                 ans.push_back(temp);
             }
             return;
         }
-        valid(cand, tar, sum, ans, temp, i + 1, n);
-        if (sum + cand[i] <= tar) {
-            sum += cand[i];
-            temp.push_back(cand[i]);
-            valid(cand, tar, sum, ans, temp, i, n);
+        // take
+        if (sum + nums[i] <= tar) {
+            temp.push_back(nums[i]);
+            comb(nums, tar, ans, temp, sum + nums[i], i);
             temp.pop_back();
-            sum -= cand[i];
         }
-        return ;
+        // skip 
+        comb(nums, tar, ans, temp, sum, i + 1);
+
+        return;
     }
-    vector<vector<int>> combinationSum(vector<int>& cand, int tar) {
-        int n = cand.size();
-        int sum = 0;
+
+    vector<vector<int>> combinationSum(vector<int>& nums, int tar) {
         vector<vector<int>> ans;
         vector<int> temp;
-        valid(cand, tar, sum, ans, temp, 0, n);
+        comb(nums, tar, ans, temp, 0, 0);
         return ans;
     }
 };
