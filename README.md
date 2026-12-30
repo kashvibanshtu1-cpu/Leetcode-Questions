@@ -13,6 +13,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0051-n-queens/) | Hard |
@@ -187,6 +188,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | [0001-two-sum](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0076-minimum-window-substring](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -380,6 +382,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0074-search-a-2d-matrix](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0130-surrounded-regions](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0200-number-of-islands/) | Medium |
@@ -447,6 +450,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0022-generate-parentheses/) | Medium |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0051-n-queens/) | Hard |
@@ -653,6 +657,7 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0051-n-queens/) | Hard |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
@@ -707,4 +712,8 @@ My personal coding journey: Storing and tracking optimal solutions to LeetCode D
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0069-sqrtx/) | Easy |
+## Dancing Links
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/kashvibanshtu1-cpu/Leetcode-Questions/tree/main/0037-sudoku-solver/) | Hard |
 <!---LeetCode Topics End-->
