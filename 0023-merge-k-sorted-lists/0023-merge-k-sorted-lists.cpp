@@ -10,30 +10,46 @@
  */
 class Solution {
 public:
-    struct cmp {
-        bool operator()(ListNode*& a,  ListNode*& b) {
-            return a->val > b->val;
+    ListNode* merge(ListNode* head1, ListNode* head2) {
+        ListNode dummy;
+        ListNode* curr = &dummy;
+        ListNode* p1 = head1;
+        ListNode* p2 = head2;
+        while (p1 != NULL && p2 != NULL) {
+            if (p1->val <= p2->val) {
+                curr->next = p1;
+                p1 = p1->next;
+            } else {
+                curr->next = p2;
+                p2 = p2->next;
+            }
+            curr = curr->next;
         }
-    };
+        while (p1 != NULL) {
+            curr->next = p1;
+            p1 = p1->next;
+            curr = curr->next;
+        }
+        while (p2 != NULL) {
+            curr->next = p2;
+            p2 = p2->next;
+            curr = curr->next;
+        }
+        return dummy.next;
+    }
+    ListNode* sort(vector<ListNode*>& lists, int start, int end) {
+        if (start > end) {
+            return NULL;
+        }
+        if (start == end)
+            return lists[start];
+        int mid = start + (end - start) / 2;
+        ListNode* head1 = sort(lists, start, mid);
+        ListNode* head2 = sort(lists, mid + 1, end);
+        return merge(head1, head2);
+    }
     ListNode* mergeKLists(vector<ListNode*>& lists) {
-        priority_queue<ListNode*, vector<ListNode*>, cmp> pq;
-        for (int i = 0; i < lists.size(); i++) {
-            if (lists[i] != NULL) {
-                pq.push(lists[i]);
-            }
-        }
-        ListNode* dummy = new ListNode(-1);
-        ListNode* tail = dummy;
-
-        while (!pq.empty()) {
-            ListNode* smallest = pq.top();
-            pq.pop();
-            tail->next = smallest;
-            tail = tail->next;
-            if (smallest->next != NULL) {
-                pq.push(smallest->next);
-            }
-        }
-        return dummy->next;
+        int k = lists.size();
+        return sort(lists, 0, k - 1);
     }
 };
